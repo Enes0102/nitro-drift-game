@@ -90,3 +90,7 @@ nitro-drift-game/
 ## Author
 
 **Enescan Güleryüz** — [@Enes0102](https://github.com/Enes0102)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE)
